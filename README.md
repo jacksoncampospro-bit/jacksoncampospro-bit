@@ -22,9 +22,9 @@ Durante anos atuando em logística, desenvolvi forte capacidade de **organizaç�
 ### 🚀 Projetos em Desenvolvimento
 
 * **<a href="https://jacksoncampospro-bit.github.io/Tela-de-projetos/">Meu Portfólio >_ [JC]</a>** — Meu site pessoal desenvolvido em HTML e CSS a partir de um layout no Figma, reunindo meus projetos, progresso de estudos e módulos concluídos.
-* **<a href="">Ponto Ná Ateliê</a>** — Meu primeiro projeto freelance: um site voltado para apresentação e venda de peças de crochê.
-* **<a href="">Tela de Aulas</a>** — Interface criada para organizar e facilitar a navegação pelas aulas dos meus estudos em programação.
-* **<a href="">Bleach</a>** — Página web desenvolvida para gerenciar contas do jogo mobile de Bleach.
+* **<a href="https://jacksoncampospro-bit.github.io/Projeto-1---Tela-de-Aulas/">Tela de Aulas</a>** — Interface criada para organizar e facilitar a navegação pelas aulas dos meus estudos em programação.
+* **<a href="https://jacksoncampospro-bit.github.io/Projeto-2---Jogo-mobile-Bleach/">Bleach</a>** — Página web desenvolvida para gerenciar contas do jogo mobile de Bleach.
+* **<a href="https://jacksoncampospro-bit.github.io/Projeto-3---Site-Ponto-Na--atelie/">Ponto Ná Ateliê</a>** — Meu primeiro projeto freelance: um site voltado para apresentação e venda de peças de crochê.
   
 
 ### 📚 Evolução nos Estudos
