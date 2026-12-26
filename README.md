@@ -21,8 +21,8 @@ Durante anos atuando em logística, desenvolvi forte capacidade de **organizaç�
 
 ### 🚀 Projetos em Desenvolvimento
 
-* **[Meu Portfólio (`>_[JC]`)]** — Meu site pessoal desenvolvido em HTML e CSS a partir de um layout no Figma, reunindo meus projetos, progresso de estudos e módulos concluídos.
-* **[Ponto Ná Ateliê]** — Meu primeiro projeto freelance: um site voltado para apresentação e venda de peças de crochê.
+* **<a href="">Meu Portfólio >_[JC]</a>** — Meu site pessoal desenvolvido em HTML e CSS a partir de um layout no Figma, reunindo meus projetos, progresso de estudos e módulos concluídos.
+* **<a href="">Ponto Ná Ateliê</a>** — Meu primeiro projeto freelance: um site voltado para apresentação e venda de peças de crochê.
 * **[Tela de Aulas]** — Interface criada para organizar e facilitar a navegação pelas aulas dos meus estudos em programação.
 * **[Bleach]** — Página web desenvolvida para gerenciar contas do jogo mobile de Bleach.
   
