@@ -38,10 +38,10 @@ Durante anos atuando em logística, desenvolvi forte capacidade de **organizaç�
 ### 📫 Onde me encontrar
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/SEU-USUARIO-AQUI" target="_blank">
+  <a href="https://www.linkedin.com/in/jackson-campos-da-silva-244773105?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:SEU-EMAIL-AQUI">
+  <a href="mailto:jacksoncampos.pro@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
