@@ -31,6 +31,7 @@ Durante anos atuando em logística, desenvolvi forte capacidade de **organizaç�
 
 - [x] **HTML5** — Módulo concluído (DevClub)
 - [x] **CSS3** — Módulo concluído (DevClub)
+- [X] **GIT & GITHUB** — Módulo concluído (DevClub)
 - [ ] **JavaScript** — Próximo passo!
 
 ---
